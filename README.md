@@ -1,10 +1,10 @@
-﻿# Animabook SF
+# Animabook SF
 
 Plataforma criativa infantil para criar e ler historias interativas com personagens animados, montar cenarios e explorar modos criativos.
 
 **Publico-alvo:** criancas (3-12 anos) consomem as historias; educadores e pais criam conteudo.
 
-**Versao atual:** 1.3.0 | **App:** [inematds.github.io/animabooksf](https://inematds.github.io/animabooksf/) (GitHub Pages, site estatico) | **Guia:** [/guia/](https://inematds.github.io/animabooksf/guia/)
+**Versao atual:** 1.3.0 | **App:** [linnoff88-dev.github.io/ (GitHub Pages, site estatico) | **Guia:** [/guia/](https://linnoff88-dev.github.io/
 
 > As historias e projetos ficam salvos no navegador de cada aparelho (localStorage). Use "Exportar copia" / "Importar copia" na tela inicial para guardar ou levar para outro aparelho.
 
@@ -153,7 +153,7 @@ _Lumi foi explorar o patio sozinha._
 ## Instalacao
 
 ```bash
-git clone git@github.com:inematds/animabooksf.git
+git clone git@github.com:linnoff88-dev/animabooksf.git
 cd animabooksf
 npm install
 npm run dev            # http://localhost:3000
@@ -235,4 +235,4 @@ Projeto privado.
 
 ---
 
-Projeto adaptado da comunidade INEMA TDS - Marca Arckhe
+Projeto adaptado da comunidade ARCKHÉ TDS - Marca Arckhe
