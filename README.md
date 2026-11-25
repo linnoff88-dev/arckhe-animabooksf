@@ -15,7 +15,7 @@ Plataforma criativa infantil para criar e ler historias interativas com personag
 ### Leitor de Historias (`/reader/?id=...`)
 - Fundo de cena em tela cheia (16:9) com transicoes suaves
 - Sprites animados com Framer Motion
-- **Dialogos estilo HQ** - baloes de fala posicionados sobre os personagens, arrastÃ¡veis
+- **Dialogos estilo HQ** - baloes de fala posicionados sobre os personagens, arrastêÂ¡veis
 - Narrador como barra no topo da cena
 - Navegacao: setas, teclado, swipe touch, clique
 - Indicador de progresso por estrelas
@@ -142,13 +142,13 @@ _Lumi foi explorar o patio sozinha._
 ```
 
 **Convencoes:**
-- `<!-- scene: fundo.svg -->` â€” define fundo da cena
-- `<!-- sprite: arquivo.svg x=% y=% scale=1.5 -->` â€” posiciona sprite
-- `<!-- sprite: arquivo.svg exit -->` â€” remove sprite
-- `**Nome**: "fala"` â€” dialogo (aparece como balao HQ no leitor)
-- `_texto_` â€” narrador (barra no topo)
-- Para personagens: `lumi_feliz.svg` â†’ id `lumi` (troca expressao)
-- Para objetos: `animal_gato.svg` â†’ id `animal_gato` (cada um e unico)
+- `<!-- scene: fundo.svg -->` ê¢â¬â define fundo da cena
+- `<!-- sprite: arquivo.svg x=% y=% scale=1.5 -->` ê¢â¬â posiciona sprite
+- `<!-- sprite: arquivo.svg exit -->` ê¢â¬â remove sprite
+- `**Nome**: "fala"` ê¢â¬â dialogo (aparece como balao HQ no leitor)
+- `_texto_` ê¢â¬â narrador (barra no topo)
+- Para personagens: `lumi_feliz.svg` ê¢â â id `lumi` (troca expressao)
+- Para objetos: `animal_gato.svg` ê¢â â id `animal_gato` (cada um e unico)
 
 ## Instalacao
 
@@ -175,8 +175,8 @@ NEXT_PUBLIC_SUPABASE_ANON_KEY=sua-anon-key
 
 ### Adicionar Assets
 
-- `public/sprites/` â€” personagens e objetos SVG
-- `public/backgrounds/` â€” cenarios SVG (16:9)
+- `public/sprites/` ê¢â¬â personagens e objetos SVG
+- `public/backgrounds/` ê¢â¬â cenarios SVG (16:9)
 - Personagens: `nome.svg`, `nome_expressao.svg`
 - Objetos: `categoria_nome.svg` (animal_, natureza_, comida_, movel_, veiculo_, brinquedo_, escola_, magia_, moda_)
 
@@ -224,10 +224,10 @@ Formato: `MAJOR.RECURSO.BUG`
 
 ## Documentacao
 
-- `doc/RELATORIO_V1.1.md` â€” Relatorio completo da versao atual
-- `PLANO_EXPANSAO.md` â€” Plano de expansao e roadmap v2/v3
-- `TODO.md` â€” Checklist de tarefas (fases 1-4 concluidas)
-- `REVISAO_COMPLETA.md` â€” Auditoria inicial do projeto
+- `doc/RELATORIO_V1.1.md` ê¢â¬â Relatorio completo da versao atual
+- `PLANO_EXPANSAO.md` ê¢â¬â Plano de expansao e roadmap v2/v3
+- `TODO.md` ê¢â¬â Checklist de tarefas (fases 1-4 concluidas)
+- `REVISAO_COMPLETA.md` ê¢â¬â Auditoria inicial do projeto
 
 ## Licenca
 
@@ -235,4 +235,4 @@ Projeto privado.
 
 ---
 
-Projeto adaptado da comunidade ARCKHÉ TDS - Marca Arckhe
+Projeto adaptado da comunidade ARCKHê TDS - ARCKHÉe
