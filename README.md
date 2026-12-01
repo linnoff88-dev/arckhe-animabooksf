@@ -1,4 +1,4 @@
-[![arckhe-animabooksf — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-animabooksf/)
+[![arckhe-animabooksf — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-animabooksf/guia/)
 
 # Animabook SF
 
@@ -6,7 +6,7 @@ Plataforma criativa infantil para criar e ler historias interativas com personag
 
 **Publico-alvo:** criancas (3-12 anos) consomem as historias; educadores e pais criam conteudo.
 
-**Versao atual:** 1.3.0 | **App:** [https://linnoff88-dev.github.io/arckhe-animabooksf/animabooksf](https://linnoff88-dev.github.io/arckhe-animabooksf/) (GitHub Pages, site estatico) | **Guia:** [/guia/](https://linnoff88-dev.github.io/arckhe-animabooksf/guia/)
+**Versao atual:** 1.3.0 | **App:** [https://linnoff88-dev.github.io/arckhe-animabooksf/animabooksf](https://linnoff88-dev.github.io/arckhe-animabooksf/guia/) (GitHub Pages, site estatico) | **Guia:** [/guia/](https://linnoff88-dev.github.io/arckhe-animabooksf/guia/)
 
 > As historias e projetos ficam salvos no navegador de cada aparelho (localStorage). Use "Exportar copia" / "Importar copia" na tela inicial para guardar ou levar para outro aparelho.
 
