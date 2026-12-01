@@ -1,10 +1,12 @@
+[![arckhe-animabooksf — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-animabooksf/)
+
 # Animabook SF
 
 Plataforma criativa infantil para criar e ler historias interativas com personagens animados, montar cenarios e explorar modos criativos.
 
 **Publico-alvo:** criancas (3-12 anos) consomem as historias; educadores e pais criam conteudo.
 
-**Versao atual:** 1.3.0 | **App:** [linnoff88-dev.github.io/ (GitHub Pages, site estatico) | **Guia:** [/guia/](https://linnoff88-dev.github.io/
+**Versao atual:** 1.3.0 | **App:** [https://linnoff88-dev.github.io/arckhe-animabooksf/animabooksf](https://linnoff88-dev.github.io/arckhe-animabooksf/) (GitHub Pages, site estatico) | **Guia:** [/guia/](https://linnoff88-dev.github.io/arckhe-animabooksf/guia/)
 
 > As historias e projetos ficam salvos no navegador de cada aparelho (localStorage). Use "Exportar copia" / "Importar copia" na tela inicial para guardar ou levar para outro aparelho.
 
@@ -15,7 +17,7 @@ Plataforma criativa infantil para criar e ler historias interativas com personag
 ### Leitor de Historias (`/reader/?id=...`)
 - Fundo de cena em tela cheia (16:9) com transicoes suaves
 - Sprites animados com Framer Motion
-- **Dialogos estilo HQ** - baloes de fala posicionados sobre os personagens, arrastêÂ¡veis
+- **Dialogos estilo HQ** - baloes de fala posicionados sobre os personagens, arrastáveis
 - Narrador como barra no topo da cena
 - Navegacao: setas, teclado, swipe touch, clique
 - Indicador de progresso por estrelas
@@ -142,13 +144,13 @@ _Lumi foi explorar o patio sozinha._
 ```
 
 **Convencoes:**
-- `<!-- scene: fundo.svg -->` ê¢â¬â define fundo da cena
-- `<!-- sprite: arquivo.svg x=% y=% scale=1.5 -->` ê¢â¬â posiciona sprite
-- `<!-- sprite: arquivo.svg exit -->` ê¢â¬â remove sprite
-- `**Nome**: "fala"` ê¢â¬â dialogo (aparece como balao HQ no leitor)
-- `_texto_` ê¢â¬â narrador (barra no topo)
-- Para personagens: `lumi_feliz.svg` ê¢â â id `lumi` (troca expressao)
-- Para objetos: `animal_gato.svg` ê¢â â id `animal_gato` (cada um e unico)
+- `<!-- scene: fundo.svg -->` — define fundo da cena
+- `<!-- sprite: arquivo.svg x=% y=% scale=1.5 -->` — posiciona sprite
+- `<!-- sprite: arquivo.svg exit -->` — remove sprite
+- `**Nome**: "fala"` — dialogo (aparece como balao HQ no leitor)
+- `_texto_` — narrador (barra no topo)
+- Para personagens: `lumi_feliz.svg` → id `lumi` (troca expressao)
+- Para objetos: `animal_gato.svg` → id `animal_gato` (cada um e unico)
 
 ## Instalacao
 
@@ -175,8 +177,8 @@ NEXT_PUBLIC_SUPABASE_ANON_KEY=sua-anon-key
 
 ### Adicionar Assets
 
-- `public/sprites/` ê¢â¬â personagens e objetos SVG
-- `public/backgrounds/` ê¢â¬â cenarios SVG (16:9)
+- `public/sprites/` — personagens e objetos SVG
+- `public/backgrounds/` — cenarios SVG (16:9)
 - Personagens: `nome.svg`, `nome_expressao.svg`
 - Objetos: `categoria_nome.svg` (animal_, natureza_, comida_, movel_, veiculo_, brinquedo_, escola_, magia_, moda_)
 
@@ -224,15 +226,11 @@ Formato: `MAJOR.RECURSO.BUG`
 
 ## Documentacao
 
-- `doc/RELATORIO_V1.1.md` ê¢â¬â Relatorio completo da versao atual
-- `PLANO_EXPANSAO.md` ê¢â¬â Plano de expansao e roadmap v2/v3
-- `TODO.md` ê¢â¬â Checklist de tarefas (fases 1-4 concluidas)
-- `REVISAO_COMPLETA.md` ê¢â¬â Auditoria inicial do projeto
+- `doc/RELATORIO_V1.1.md` — Relatorio completo da versao atual
+- `PLANO_EXPANSAO.md` — Plano de expansao e roadmap v2/v3
+- `TODO.md` — Checklist de tarefas (fases 1-4 concluidas)
+- `REVISAO_COMPLETA.md` — Auditoria inicial do projeto
 
 ## Licenca
 
 Projeto privado.
-
----
-
-Projeto adaptado da comunidade ARCKHê TDS - ARCKHÉe

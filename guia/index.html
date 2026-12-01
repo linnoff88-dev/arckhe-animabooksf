@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Animabook SF ê¢â¬â histêÂ³rias interativas para crianêÂ§as criarem e lerem</title>
@@ -10,13 +11,13 @@
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#E2A23B; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#b9791d; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
@@ -45,7 +46,7 @@
   nav .links a.sec{color:var(--mut)} nav .links a.sec:hover{color:var(--txt)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:760px){nav .links a.sec{display:none}}
   .hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
@@ -74,7 +75,7 @@
   pre{background:#0a0a0e;border:1px solid var(--line);border-radius:12px;padding:16px 18px;overflow:auto;font-size:.86rem;line-height:1.6;color:#d6d6e0}
   pre .c{color:#6f6f7c} pre .k{color:var(--amb2)} pre .s{color:#9ece6a}
   .step{display:grid;grid-template-columns:46px 1fr;gap:16px;margin-bottom:26px}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
   .ex{display:grid;grid-template-columns:1fr 1fr;gap:18px}
@@ -108,7 +109,7 @@
     <a class="sec" href="#exemplos">Exemplos</a>
     <a class="sec" href="#roadmap">Roadmap</a>
     <button class="tgl" id="themeToggle" aria-label="Alternar tema" title="Alternar tema">ê°Å¸Åâ¢</button>
-    <a class="btn" href="https://github.com/linnoff88-dev/animabooksf" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-animabooksf" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -122,7 +123,7 @@
       <div class="cta">
         <a class="btn" href="../">Abrir o app</a>
         <a class="btn ghost" href="#guia">ComeêÂ§ar o guia</a>
-        <a class="btn ghost" href="https://github.com/linnoff88-dev/animabooksf" target="_blank" rel="noopener">Ver no GitHub</a>
+        <a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-animabooksf" target="_blank" rel="noopener">Ver no GitHub</a>
       </div>
     </div>
     <figure><img src="assets/hero.png" alt="IlustraêÂ§êÂ£o de uma crianêÂ§a criando uma histêÂ³ria interativa com personagens animados no Animabook SF"></figure>
@@ -155,7 +156,7 @@
 <section id="pre"><div class="wrap">
   <span class="chip">PrêÂ©-requisitos</span>
   <h2>O que precisa estar instalado</h2>
-  <p class="sub">Para sêÂ³ usar, nêÂ£o precisa instalar nada: o app abre no navegador em <a href="../">linnoff88-dev.github.io/ Para mexer no cêÂ³digo, êÂ© um projeto Next.js que vira site estêÂ¡tico. Supabase êÂ© opcional, sêÂ³ para guardar na nuvem em vez de no navegador.</p>
+  <p class="sub">Para sêÂ³ usar, nêÂ£o precisa instalar nada: o app abre no navegador em <a href="../">https://linnoff88-dev.github.io/arckhe-animabooksf/ Para mexer no cêÂ³digo, êÂ© um projeto Next.js que vira site estêÂ¡tico. Supabase êÂ© opcional, sêÂ³ para guardar na nuvem em vez de no navegador.</p>
   <div class="grid g3">
     <div class="card"><h3>Node.js + npm</h3><p>Runtime do Next.js 16 / React 19.</p><pre><span class="c"># confira a versêÂ£o</span>
 node -v</pre></div>
@@ -223,7 +224,7 @@ git clone git@github.com:linnoff88-dev/animabooksf.git</pre></div>
   <h2>Onde ver o projeto em aêÂ§êÂ£o</h2>
   <p class="sub">O app estêÂ¡ no ar no GitHub Pages ê¢â¬â dêÂ¡ pra explorar leitor, editor e modos criativos sem instalar nada.</p>
   <div class="grid g2">
-    <div class="card"><h3>ê°Å¸ÅÂ App no ar</h3><p><a href="../">linnoff88-dev.github.io/ As histêÂ³rias e projetos ficam salvos no navegador de cada aparelho; use ê¢â¬ÅExportar cêÂ³piaê¢â¬Â e ê¢â¬ÅImportar cêÂ³piaê¢â¬Â na tela inicial para guardar ou levar para outro aparelho.</p></div>
+    <div class="card"><h3>ê°Å¸ÅÂ App no ar</h3><p><a href="../">https://linnoff88-dev.github.io/arckhe-animabooksf/ As histêÂ³rias e projetos ficam salvos no navegador de cada aparelho; use ê¢â¬ÅExportar cêÂ³piaê¢â¬Â e ê¢â¬ÅImportar cêÂ³piaê¢â¬Â na tela inicial para guardar ou levar para outro aparelho.</p></div>
     <div class="card"><h3>ê°Å¸âÂ Formato de histêÂ³ria</h3><p>Veja o exemplo completo em Markdown no README do repositêÂ³rio ê¢â¬â cenas, sprites, diêÂ¡logos e narraêÂ§êÂ£o, tudo em texto simples versionêÂ¡vel em Git.</p></div>
   </div>
 </div></section>
@@ -242,7 +243,7 @@ git clone git@github.com:linnoff88-dev/animabooksf.git</pre></div>
   <div class="wrap">
     <div class="pill">Next.js 16</div><div class="pill">React 19</div><div class="pill">Framer Motion</div><div class="pill">Tailwind CSS 4</div>
     <p style="margin-top:18px">Animabook SF êÂ· plataforma criativa infantil de histêÂ³rias interativas êÂ·
-      <a href="https://github.com/linnoff88-dev/animabooksf">linnoff88-dev/animabooksf</a> êÂ·
+      <a href="https://github.com/linnoff88-dev/arckhe-animabooksf">linnoff88-dev/animabooksf</a> êÂ·
       <a href="https://ARCKHê AI">ARCKHê AI</a></p>
   </div>
 </footer>

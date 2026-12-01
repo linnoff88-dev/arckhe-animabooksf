@@ -79,7 +79,7 @@ O que precisa mudar:
 2. As 7 rotas de `src/app/api/*` e o `force-dynamic` nêÂ£o existem em export estêÂ¡tico. Seria preciso criar um adaptador cliente (`localStorage`/IndexedDB) com a mesma interface do `storageAdapter.ts` (`listStories`, `getStory`, `saveStory`, `deleteStory`, `listProjects`ê¢â¬Â¦), que jêÂ¡ estêÂ¡ isolado. SêÂ£o 8 arquivos com `fetch(`.
 3. A histêÂ³ria de exemplo e as listas de assets (`/api/assets`, `/api/creative-assets`, que hoje leem pastas do disco) viram JSON estêÂ¡tico gerado no build: um script lêÂª `public/` e `data/stories/*.md` e grava `public/data/*.json`.
 4. As rotas dinêÂ¢micas `[storyId]`, `[id]` e `[mode]/[id]` precisam de `generateStaticParams` para as fixas (`demo`, `new`, os 5 modos). HistêÂ³rias criadas pelo usuêÂ¡rio passam a abrir por `?id=` ou hash (`/reader/?id=...`).
-5. HêÂ¡ cerca de 30 caminhos literais `/sprites/`, `/backgrounds/`, `/assets/` e `/api/` no `src` que quebram sob `/animabooksf/` sem um helper de prefixo (`withBase()`). Essa êÂ© a maior parte do trabalho braêÂ§al.
+5. HêÂ¡ cerca de 30 caminhos literais `/sprites/`, `/backgrounds/`, `/assets/` e `/api/` no `src` que quebram sob `/arckhe-animabooksf/` sem um helper de prefixo (`withBase()`). Essa êÂ© a maior parte do trabalho braêÂ§al.
 6. Workflow do Pages (Actions) ou build para `docs/`. Lembrete: o push de workflow pela conta `linnoff88-dev` vai por SSH.
 
 Limites depois da migraêÂ§êÂ£o:
@@ -101,7 +101,7 @@ Limites depois da migraêÂ§êÂ£o:
 
 ## AtualizaêÂ§êÂ£o 19/10/2026 ê¢â¬â publicado no GitHub Pages (v1.3.0)
 
-A avaliaêÂ§êÂ£o acima foi implementada. O app estêÂ¡ em https://linnoff88-dev.github.io/ e o guia continua em `/guia/`.
+A avaliaêÂ§êÂ£o acima foi implementada. O app estêÂ¡ em https://linnoff88-dev.github.io/arckhe-animabooksf/ e o guia continua em `/guia/`.
 
 O que mudou:
 - `next.config.ts`: `output: 'export'`, `basePath` vindo de `NEXT_PUBLIC_BASE_PATH` (vazio no local, `/animabooksf` no Pages), `trailingSlash`, imagens sem otimizaêÂ§êÂ£o.
@@ -114,7 +114,7 @@ O que mudou:
 - Workflow do Pages: `npm ci` + build com prefixo + `guia/` e `capa/` copiados para `out/`.
 - Guia: botêÂ£o "Abrir o app", texto de instalaêÂ§êÂ£o/armazenamento atualizado e grade sem rolagem lateral no desktop (`minmax(0,1fr)`).
 
-Teste (build com prefixo, servido em `/animabooksf/` local, Playwright, 390êâ844 com toque e 1366êâ800): home com histêÂ³ria pronta, leitor atêÂ© "Fim!", editor nova ê¢â â salvar ê¢â â recarregar, histêÂ³ria na estante, modo decoraêÂ§êÂ£o ê¢â â salvar, galeria, visualizar, exportar ê¢â â apagar ê¢â â importar, e as pêÂ¡ginas create, challenges, events, profile, dashboard, leitor com id inexistente, create/city e guia. Sem rolagem lateral, sem imagem quebrada, sem `pageerror` e sem resposta 4xx.
+Teste (build com prefixo, servido em `/arckhe-animabooksf/` local, Playwright, 390êâ844 com toque e 1366êâ800): home com histêÂ³ria pronta, leitor atêÂ© "Fim!", editor nova ê¢â â salvar ê¢â â recarregar, histêÂ³ria na estante, modo decoraêÂ§êÂ£o ê¢â â salvar, galeria, visualizar, exportar ê¢â â apagar ê¢â â importar, e as pêÂ¡ginas create, challenges, events, profile, dashboard, leitor com id inexistente, create/city e guia. Sem rolagem lateral, sem imagem quebrada, sem `pageerror` e sem resposta 4xx.
 
 Limites que continuam: cada navegador guarda sêÂ³ as prêÂ³prias criaêÂ§êÂµes (sem turma nem compartilhamento); o painel do educador nêÂ£o junta o progresso dos alunos; limpar os dados do navegador apaga tudo que nêÂ£o foi exportado.
 
