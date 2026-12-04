@@ -1,8 +1,8 @@
 'use client';
 
 // Armazenamento do AnimaBook, todo no navegador (o site é estático, roda no GitHub Pages).
-// - Com NEXT_PUBLIC_SUPABASE_URL/ANON_KEY no build: histórias e projetos vêo para o Supabase.
-// - Sem essas variáveis (padrêo): ficam no localStorage deste aparelho.
+// - Com NEXT_PUBLIC_SUPABASE_URL/ANON_KEY no build: histórias e projetos vão para o Supabase.
+// - Sem essas variáveis (padrão): ficam no localStorage deste aparelho.
 // - Listas de imagens e histórias prontas vêm de /data/catalogo.json (scripts/gera-catalogo.mjs).
 // Chame estas funções só no cliente (useEffect/handlers), nunca durante o render.
 
@@ -45,7 +45,7 @@ function writeMap<T>(key: string, map: Record<string, Saved<T>>) {
   try {
     localStorage.setItem(key, JSON.stringify(map));
   } catch {
-    throw new Error('Nêo deu para salvar: o espaço do navegador acabou. Exporte e apague histórias antigas.');
+    throw new Error('Não deu para salvar: o espaço do navegador acabou. Exporte e apague histórias antigas.');
   }
 }
 
@@ -100,7 +100,7 @@ export interface StoryMeta {
   title: string;
   scenesCount: number;
   updatedAt?: string;
-  /** História pronta que veio com o site (nêo dá para apagar, só editar uma cópia). */
+  /** História pronta que veio com o site (não dá para apagar, só editar uma cópia). */
   builtin?: boolean;
 }
 
@@ -217,7 +217,7 @@ export async function listAssets(type: 'sprite' | 'background'): Promise<AssetFi
   }));
 }
 
-// --- Projetos criativos (decoraçêo, construçêo, cidade, moda, campo) ---
+// --- Projetos criativos (decoração, construção, cidade, moda, campo) ---
 
 export interface ProjectMeta {
   id: string;
@@ -384,7 +384,7 @@ export function exportBackup(): Backup {
 export function importBackup(raw: unknown): number {
   const b = raw as Partial<Backup>;
   if (!b || b.app !== 'animabook' || typeof b.stories !== 'object' || typeof b.projects !== 'object') {
-    throw new Error('Esse arquivo nêo é uma cópia do AnimaBook.');
+    throw new Error('Esse arquivo não é uma cópia do AnimaBook.');
   }
   let n = 0;
   const merge = <T,>(key: string, incoming: Record<string, Saved<T>>) => {
