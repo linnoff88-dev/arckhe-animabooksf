@@ -234,3 +234,11 @@ Formato: `MAJOR.RECURSO.BUG`
 ## Licenca
 
 Projeto privado.
+
+## Na mesma família (N12)
+
+Outros projetos do núcleo **N12** — 3D, visual e criativo:
+
+- [astra3d](https://linnoff88-dev.github.io/arckhe-astra3d/guia/)
+- [foto-muda-so-o-detalhe](https://linnoff88-dev.github.io/arckhe-foto-muda-so-o-detalhe/guia/)
+- [astra63-lab](https://linnoff88-dev.github.io/arckhe-astra63-lab/guia/)
